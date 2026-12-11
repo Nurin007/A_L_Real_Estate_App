@@ -78,9 +78,6 @@ its service area as Sylhet city. The app uses that public profile image as its
 logo and displays **Sylhet, Bangladesh**. The owner-provided phone numbers are
 available as call links in the business contact dialog. No exact street address
 was available in the public preview.
-
-- Facebook page: <https://www.facebook.com/share/1A1LMip5U8/>
-- Owner phone numbers: `01728645251`, `+880 1728-955931`
 - The luxury furnished rental is based on the public Facebook post and its
   supplied photos. Its price, exact property address, and current availability
   are not shown in that post and should be confirmed with the owner.
